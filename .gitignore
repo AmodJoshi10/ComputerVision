@@ -1,0 +1,71 @@
+# ==========================================
+# 1. DATA & MACHINE LEARNING SPECIFIC
+# ==========================================
+data/
+datasets/
+wandb/
+logs/
+runs/
+tensorboard/
+*.ipynb_checkpoints/
+
+# Saved Model Weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+models/saved_weights/
+checkpoints/
+
+# ==========================================
+# 2. PYTHON & ENVIRONMENTS
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+myenv/
+.venv/
+miniconda3/
+anaconda3/
+
+# Python packaging & builds
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# ==========================================
+# 3. SECRETS & CONFIGURATIONS
+# ==========================================
+.env
+secrets.json
+
+# ==========================================
+# 4. IDEs & CODE EDITORS
+# ==========================================
+# VS Code
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# ==========================================
+# 5. OPERATING SYSTEM JUNK
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini

@@ -1,0 +1,24 @@
+project : 
+  name : alexnet
+  description : "Testing AlexNet on Food-101 dataset"
+  
+dataset :
+  name : food-101
+  path : /home/amod/Projects/ComputerVision/data/food-101
+  num_classes : 101
+  input_size : 224
+
+model :
+  name : alexnet
+  pretrained : False
+
+training :
+  seed : 42
+  batch_size : 256
+  learning_rate : 0.0001
+  epochs : 50
+  device : cuda 
+  crash : True
+
+
+

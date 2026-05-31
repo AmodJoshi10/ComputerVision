@@ -1,0 +1,24 @@
+project : 
+  name : vgg16
+  description : "Testing vgg16 on Food-101 dataset"
+  
+dataset :
+  name : food-101
+  path : ../data/food-101
+  num_classes : 101
+  input_size : 224
+
+model :
+  name : vgg16
+  pretrained : False
+
+training :
+  seed : 42
+  batch_size : 128
+  learning_rate : 0.0001
+  epochs : 50
+  device : cuda 
+  crash : False
+
+
+
